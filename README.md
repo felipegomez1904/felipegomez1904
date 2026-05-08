@@ -1,11 +1,11 @@
-# 👋 Hola, soy Felipe
+Hola, Soy Felipe
 
-💻 Desarrollador Junior enfocado en desarrollo web y bases de datos.  
-🚀 Actualmente fortaleciendo mis habilidades mediante proyectos prácticos y desarrollo de soluciones funcionales.
+Desarrollador Junior enfocado en desarrollo web y bases de datos.  
+Actualmente fortaleciendo mis habilidades mediante proyectos prácticos y desarrollo de soluciones funcionales.
 
 ---
 
-## 🧠 Tecnologías y herramientas
+##  Tecnologías y herramientas
 
 - HTML, CSS, JavaScript
 - PHP
@@ -14,23 +14,19 @@
 - SQL y Firebase
 - APIs REST
 - Git y GitHub
+- C# (básico)
 
 ---
 
-## 📂 Proyectos
+##  Proyectos
 
-### 🔹 Sistema de Inventario
-Aplicación para gestión de inventario de grúas y equipos electrónicos utilizando Angular y Firebase.
-
-### 🔹 Incident Manager System
-Sistema de gestión de incidencias con dashboard, manejo de estados y consultas SQL.
-
-### 🔹 CRUD de Usuarios
-Proyecto enfocado en operaciones CRUD y manejo de bases de datos.
+- Sistema de Inventario
+- Incident Manager System
+- CRUD de Usuarios
 
 ---
 
-## 📈 Actualmente aprendiendo
+##  Actualmente aprendiendo
 
 - Backend con PHP
 - APIs REST
@@ -39,6 +35,6 @@ Proyecto enfocado en operaciones CRUD y manejo de bases de datos.
 
 ---
 
-## 📫 Contacto +57 3016861115
+##  Contacto +57 3016861115
 
-- LinkedIn: (pon aquí tu link)
+- LinkedIn: https://www.linkedin.com/in/joan-felipe-gomez-ballesteros-898a80247/
